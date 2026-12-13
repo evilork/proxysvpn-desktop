@@ -2,7 +2,7 @@
 
 > 🇷🇺 [Русская версия](README_RU.md)
 
-Desktop VPN client for the [ProxysVPN](https://proxysvpn.com) service, for
+Desktop VPN client for the [ProxysVPN](https://proksya.com) service, for
 **macOS, Windows and Linux**. It routes the system's IPv4 traffic through a
 VLESS (Reality / XHTTP) or Hysteria2 node, with the service's split routing:
 Russian sites and anything on your "always direct" list go straight out.
@@ -224,6 +224,6 @@ compile the engine ourselves, is in [scripts/libxray](scripts/libxray).
 
 ## Links
 
-- [proxysvpn.com](https://proxysvpn.com) — the service
+- [proksya.com](https://proksya.com) — the service (this address opens in Russia; [proxysvpn.com](https://proxysvpn.com) is the same site elsewhere)
 - [@proxysvpn_bot](https://t.me/proxysvpn_bot) — Telegram bot for accounts and payments
 - [Issues](https://github.com/evilork/proxysvpn-desktop/issues) — bug reports and feature requests

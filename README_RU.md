@@ -2,7 +2,7 @@
 
 > 🇬🇧 [English version](README.md)
 
-VPN-клиент для компьютера под сервис [ProxysVPN](https://proxysvpn.com) —
+VPN-клиент для компьютера под сервис [ProxysVPN](https://proksya.com) —
 **macOS, Windows и Linux**. Пропускает IPv4-трафик системы через узел VLESS
 (Reality / XHTTP) или Hysteria2 с раздельной маршрутизацией сервиса:
 российские сайты и всё из вашего списка «всегда напрямую» идут напрямую.
@@ -222,6 +222,6 @@ npm-пакеты приложения и эти GPL-модули. Остальн
 
 ## Ссылки
 
-- [proxysvpn.com](https://proxysvpn.com) — сервис
+- [proksya.com](https://proksya.com) — сервис (этот адрес открывается в России; [proxysvpn.com](https://proxysvpn.com) — тот же сайт за её пределами)
 - [@proxysvpn_bot](https://t.me/proxysvpn_bot) — Telegram-бот для аккаунта и оплаты
 - [Issues](https://github.com/evilork/proxysvpn-desktop/issues) — сообщения об ошибках и предложения
